@@ -138,9 +138,11 @@ def test_paid_openrouter_prohibited(settings):
 
     budget = RequestBudget()
 
-    with httpx.Client(transport=httpx.MockTransport(fake_response)) as client:
-        with pytest.raises(GatewayUnavailableError):
-            LLMGateway(settings, client).complete("System", "User", budget)
+    with (
+        httpx.Client(transport=httpx.MockTransport(fake_response)) as client,
+        pytest.raises(GatewayUnavailableError),
+    ):
+        LLMGateway(settings, client).complete("System", "User", budget)
 
     assert budget.attempts == 0
 
@@ -151,9 +153,11 @@ def test_budget_prevents_fallback(settings):
 
     budget = RequestBudget(limit=1)
 
-    with httpx.Client(transport=httpx.MockTransport(handler)) as client:
-        with pytest.raises(BudgetExceededError):
-            LLMGateway(settings, client).complete("System", "User", budget)
+    with (
+        httpx.Client(transport=httpx.MockTransport(handler)) as client,
+        pytest.raises(BudgetExceededError),
+    ):
+        LLMGateway(settings, client).complete("System", "User", budget)
 
     assert budget.attempts == 1
 
@@ -164,9 +168,11 @@ def test_all_providers_fail(settings):
 
     budget = RequestBudget()
 
-    with httpx.Client(transport=httpx.MockTransport(handler)) as client:
-        with pytest.raises(GatewayUnavailableError):
-            LLMGateway(settings, client).complete("System", "User", budget)
+    with (
+        httpx.Client(transport=httpx.MockTransport(handler)) as client,
+        pytest.raises(GatewayUnavailableError),
+    ):
+        LLMGateway(settings, client).complete("System", "User", budget)
 
     assert budget.attempts == 3
 

@@ -1,8 +1,8 @@
 component,runs,median_ms,p95_ms,min_ms,max_ms
-financial_engine,10,36.155,44.194,35.084,48.154
-reconciliation_engine,10,67.767,102.389,63.817,125.633
-fraud_engine,10,141.138,206.506,127.65,220.212
-credit_engine,10,47.935,56.925,37.888,58.721
-operational_engine,10,107.427,154.898,101.047,186.092
-sql_query,10,32.904,36.817,26.597,37.752
-policy_retrieval,10,13.303,15.149,11.152,15.389
+financial_engine,10,35.53,39.174,31.179,39.471
+reconciliation_engine,10,72.309,124.523,59.388,156.816
+fraud_engine,10,138.899,200.549,129.151,207.747
+credit_engine,10,41.618,50.451,36.996,50.79
+operational_engine,10,107.369,179.086,91.186,183.815
+sql_query,10,35.214,40.604,27.099,41.248
+policy_retrieval,10,12.226,12.988,11.214,13.19

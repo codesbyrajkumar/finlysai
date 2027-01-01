@@ -2,6 +2,6 @@
   "python": "3.12.16",
   "platform": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.41",
   "processor": "",
-  "peak_process_memory_mib": 409.86,
+  "peak_process_memory_mib": 408.86,
   "gpu_required": false
 }
