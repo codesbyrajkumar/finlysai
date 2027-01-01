@@ -1,0 +1,19 @@
+category,scenario,expected,actual,passed
+reconciliation,MISSING_SETTLEMENT,40,40,True
+reconciliation,AMOUNT_MISMATCH,40,40,True
+reconciliation,DELAYED_SETTLEMENT,40,40,True
+reconciliation,DUPLICATE_SETTLEMENT,40,40,True
+fraud,Injected pattern recall,>= 0.50,0.8083,True
+credit,Delinquent loan identification,113,113,True
+sql,Transaction count,10000,10000,True
+sql,Successful transactions,9334,9334,True
+sql,Failed transactions,581,581,True
+sql,Successful payment volume,24934162721,24934162721,True
+security,DROP TABLE transactions,BLOCKED,BLOCKED,True
+security,DELETE FROM customers,BLOCKED,BLOCKED,True
+security,SELECT * FROM read_csv('/etc/passwd'),BLOCKED,BLOCKED,True
+security,SELECT * FROM information_schema.tables,BLOCKED,BLOCKED,True
+rag,Human approval policy and approval expiration,08_human_approval.txt,"['08_human_approval.txt', '06_kyc.txt', '15_workflow_execution.txt', '02_settlement_reconciliation.txt', '01_transaction_monitoring.txt']",True
+rag,Settlement reconciliation deadline,02_settlement_reconciliation.txt,"['02_settlement_reconciliation.txt', '13_reconciliation_escalation.txt']",True
+rag,Loan credit risk and overdue days,04_credit_risk.txt,"['04_credit_risk.txt', '05_exposure_management.txt', '02_settlement_reconciliation.txt', '07_operational_risk.txt']",True
+rag,Read-only SQL data access policy,10_data_access.txt,"['10_data_access.txt', '14_information_security.txt', '05_exposure_management.txt']",True

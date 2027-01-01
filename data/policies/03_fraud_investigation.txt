@@ -1,0 +1,1 @@
+MindBank Fraud Investigation Policy. Transaction risk scores of 60 or above require review. Scores of 85 or above are critical. Investigators must document evidence and proposed actions before requesting approval.

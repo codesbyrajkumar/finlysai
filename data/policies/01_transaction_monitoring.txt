@@ -1,0 +1,1 @@
+MindBank Transaction Monitoring Policy. Successful payments must be monitored for unusual amounts, repeated payment references, unexpected devices and transaction velocity. A risk alert requires investigation, not an automatic finding of fraud.

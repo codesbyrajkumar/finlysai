@@ -1,0 +1,1 @@
+MindBank AI Governance Policy. AI-generated financial statements must be supported by verified database results or policy evidence. Insufficient evidence must be disclosed. AI agents cannot authorize their own proposed actions.

@@ -1,0 +1,1 @@
+MindBank Operational Risk Policy. Payment gateway failure rates of 15 percent or more require escalation. Gateway p95 latency above 2000 milliseconds requires review.

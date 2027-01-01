@@ -1,0 +1,1 @@
+MindBank Settlement Reconciliation Policy. Payment settlements are due within 48 hours. The reconciliation tolerance is INR 1. Missing, delayed, duplicate and amount-mismatched settlements must be recorded as exceptions.

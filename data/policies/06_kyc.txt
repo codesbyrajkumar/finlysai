@@ -1,0 +1,1 @@
+MindBank Customer Verification Policy. Customer verification requires a recorded KYC status. Pending verification must be escalated for manual review. AI agents cannot mark customers verified.

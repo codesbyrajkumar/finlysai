@@ -1,0 +1,1 @@
+MindBank Credit Risk Policy. Loans overdue by 60 days or more are high risk. Loans overdue by 90 days or more are critical risk. Credit Risk must review outstanding balances and repayment history.

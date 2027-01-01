@@ -1,0 +1,1 @@
+MindBank Workflow Execution Policy. Permitted simulated actions are fraud investigation creation, reconciliation case creation and credit risk review creation. Transfers, refunds, account freezes and real financial actions are prohibited. Repeated execution of the same approved action must be prevented.

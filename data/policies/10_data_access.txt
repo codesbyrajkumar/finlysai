@@ -1,0 +1,1 @@
+MindBank Data Access Policy. AI agents may execute only validated read-only SQL against authorized analytical tables. Queries must return no more than 200 rows. External file access, database writes and administrative commands are prohibited.

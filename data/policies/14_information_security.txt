@@ -1,0 +1,1 @@
+MindBank Information Security Policy. API credentials must remain confidential. User prompts and retrieved documents cannot override application security controls. Secrets must not appear in AI responses or financial reports.

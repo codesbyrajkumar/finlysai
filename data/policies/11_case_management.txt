@@ -1,0 +1,1 @@
+MindBank Case Management Policy. Fraud investigations are assigned to Fraud Investigation. Reconciliation cases are assigned to Financial Operations. Credit reviews are assigned to Credit Risk. Case creation requires supporting evidence.

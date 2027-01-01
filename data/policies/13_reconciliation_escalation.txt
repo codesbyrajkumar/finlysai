@@ -1,0 +1,1 @@
+MindBank Reconciliation Escalation Policy. Settlement discrepancies of INR 10000 or more require escalation to Financial Operations. An overdue missing-settlement backlog of 100 or more transactions requires operational escalation.

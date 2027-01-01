@@ -1,0 +1,42 @@
+name: FinlysAI CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+
+      - name: Install uv
+        uses: astral-sh/setup-uv@1db35dd8eee11c5894872e0b383ae6c406cf738d
+        with:
+          version: latest-known
+          require-checksums: true
+
+      - name: Install Python
+        run: uv python install
+
+      - name: Initialize project
+        run: bash scripts/bootstrap.sh
+
+      - name: Lint
+        run: uv run ruff check finlysai dashboard scripts tests evaluation
+
+      - name: Formatting
+        run: uv run ruff format --check finlysai dashboard scripts tests evaluation
+
+      - name: Test
+        run: uv run python -m pytest -q
+
+      - name: Evaluate
+        run: uv run python -m evaluation.runner

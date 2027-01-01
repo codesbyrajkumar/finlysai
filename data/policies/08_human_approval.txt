@@ -1,0 +1,1 @@
+MindBank Human Approval Policy. Every case-creation workflow requires explicit approval by an authorized reviewer. Approvals expire after 30 minutes and are valid only for the original action parameters. Rejected or expired approvals must never execute.

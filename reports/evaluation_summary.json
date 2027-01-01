@@ -1,0 +1,20 @@
+{
+  "total_scenarios": 18,
+  "passed": 18,
+  "failed": 0,
+  "pass_rate": 1.0,
+  "fraud_metrics": {
+    "true_positive": 97,
+    "false_positive_proxy": 0,
+    "false_negative": 23,
+    "true_negative_proxy": 9880,
+    "precision_proxy": 1.0,
+    "injected_pattern_recall": 0.8083333333333333,
+    "f1_proxy": 0.8940092165898618
+  },
+  "rag_metrics": {
+    "hit_rate_at_5": 1.0,
+    "mean_reciprocal_rank": 1.0,
+    "queries": 4
+  }
+}

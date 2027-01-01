@@ -37,6 +37,7 @@ class Settings(BaseSettings):
     max_sql_rows: int = 200
     max_workflow_seconds: int = 180
     max_retrieved_chunks: int = 5
+    reviewer_token: SecretStr = SecretStr("")
 
 
 @lru_cache
