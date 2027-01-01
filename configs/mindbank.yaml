@@ -1,0 +1,118 @@
+customer:
+  id: mindbank
+  name: MindBank
+  domain: digital_banking
+  fictional: true
+  currency: INR
+  timezone: Asia/Kolkata
+
+dataset:
+  seed: 42
+  as_of: "2026-12-31T23:59:59"
+  customers: 1000
+  accounts: 2000
+  transactions: 10000
+  settlements: 5000
+  loans: 500
+  repayments: 2000
+  risk_events: 300
+  historical_cases: 100
+
+payments:
+  gateways:
+    - Gateway_A
+    - Gateway_B
+    - Gateway_C
+  methods:
+    - UPI
+    - CARD
+    - NET_BANKING
+    - WALLET
+
+reconciliation:
+  tolerance_paise: 100
+  settlement_due_hours: 48
+  fee_bps: 100
+  escalation_threshold_paise: 1000000
+
+fraud:
+  large_amount_paise: 10000000
+  velocity_window_minutes: 30
+  velocity_threshold: 5
+  failed_attempt_threshold: 3
+  historical_amount_multiplier: 4
+  weights:
+    large_amount: 25
+    high_velocity: 30
+    duplicate_payment: 35
+    failed_attempts: 20
+    unusual_amount: 25
+    new_device: 15
+    unusual_timing: 10
+  severity:
+    medium: 30
+    high: 60
+    critical: 85
+
+credit:
+  high_exposure_paise: 50000000
+  high_risk_dpd: 60
+  critical_risk_dpd: 90
+  missed_repayment_threshold: 3
+  delinquency_buckets:
+    - 0
+    - 30
+    - 60
+    - 90
+
+operational:
+  gateway_failure_rate: 0.15
+  latency_threshold_ms: 2000
+  reconciliation_backlog_threshold: 100
+
+sql:
+  allowed_tables:
+    - customers
+    - accounts
+    - transactions
+    - settlements
+    - loans
+    - repayments
+    - risk_events
+    - historical_investigations
+  max_rows: 200
+  max_length: 5000
+  timeout_seconds: 10
+
+approval:
+  required: true
+  expiration_minutes: 30
+  reviewer: demo_risk_manager
+  allowed_actions:
+    - create_fraud_investigation
+    - create_reconciliation_case
+    - create_credit_risk_review
+  teams:
+    fraud: Fraud Investigation
+    reconciliation: Financial Operations
+    credit: Credit Risk
+    operational: Operational Risk
+
+workflow:
+  max_llm_requests: 6
+  max_refinements: 1
+  max_sql_corrections: 1
+  max_actions: 1
+  max_concurrent: 1
+  timeout_seconds: 180
+
+rag:
+  chunk_size: 700
+  chunk_overlap: 100
+  top_k: 5
+  max_chunks: 2000
+  max_file_size_mb: 10
+
+report:
+  title: MindBank Financial Investigation Report
+  disclaimer: Fictional customer and synthetic financial data.
