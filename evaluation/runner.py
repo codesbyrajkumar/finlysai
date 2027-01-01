@@ -133,8 +133,10 @@ def main():
         ),
         (
             "Successful payment volume",
-            ("SELECT SUM(amount_paise) AS result FROM transactions "
-            "WHERE status = 'SUCCESS'"),
+            (
+                "SELECT SUM(amount_paise) AS result FROM transactions "
+                "WHERE status = 'SUCCESS'"
+            ),
             24934162721,
         ),
     ]
